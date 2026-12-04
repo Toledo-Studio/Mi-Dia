@@ -32,3 +32,12 @@ CAMBIO v4: Se ha quitado el botón de temporizador de las tarjetas de actividade
 
 
 MEJORA DEL TEMPORIZADOR EN MODO FOCO (v5): reloj grande y centrado, con tonos malva/gris discretos. En los últimos cinco segundos realiza destellos suaves. Al llegar a cero muestra el aviso de tiempo terminado, pero NO marca la actividad como completada ni la elimina; la usuaria decide manualmente si la completa o vuelve a iniciarla.
+
+
+PLANIFICAR FECHAS FUTURAS (v6): Desde el botón «Otra fecha» se puede elegir hoy o cualquier fecha futura, incluso de semanas posteriores. Las actividades de esas fechas se guardan por fecha exacta, separadas de la plantilla semanal, y se pueden añadir, editar y eliminar. Las notas también se guardan por fecha. La plantilla semanal no se modifica. La copia JSON incluye estos datos.
+
+
+NAVEGACIÓN ENTRE SEMANAS (v7): Se elimina el selector «Otra fecha». La fila de días permite deslizar horizontalmente para avanzar o retroceder semanas. También hay flechas laterales y un rótulo con el rango de fechas. Cada semana muestra sus fechas reales; al seleccionar un día de otra semana, sus actividades se guardan por fecha concreta sin alterar la plantilla semanal habitual. La navegación mantiene el día de la semana seleccionado.
+
+
+CORRECCIÓN DE REPETICIÓN (v8): Al navegar a semanas posteriores se muestran también las actividades de la plantilla semanal, excepto las configuradas como «Solo esta vez». Las actividades nuevas añadidas desde una fecha futura se guardan como puntuales para esa fecha y no alteran la plantilla semanal. Las actividades recurrentes editadas o eliminadas desde la vista futura actualizan la plantilla semanal.
